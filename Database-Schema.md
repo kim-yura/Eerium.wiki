@@ -23,7 +23,7 @@
 | like_count    | varchar   | not null                  |
 | created_at    | timestamp | not null                  |
 
-`user_id` references `users` table
+* `user_id` references `users` table
 
 ### `comments`
 
@@ -36,8 +36,9 @@
 | like_count    | int       |                           |
 | created_at    | timestamp | not null                  |
 
-`story_id` references `stories` table
-`user_id` references `users` table
+* `story_id` references `stories` table
+
+* `user_id` references `users` table
 
 ### `likes`
 
@@ -48,9 +49,11 @@
 | story_id      | int       | foreign key               |
 | created_at    | timestamp | not null                  |
 
-`user_id` references `users` table
-`comment_id` references `comments` table
-`story_id` references `stories` table
+* `user_id` references `users` table
+
+* `comment_id` references `comments` table
+
+* `story_id` references `stories` table
 
 ### `follows`
 
@@ -59,7 +62,8 @@
 | creator_id    | int       | not null, foreign key     |
 | follower_id   | int       | not null, foreign key     |
 
-`creator_id` references `users` table
-`follower_id` references `users` table
+* `creator_id` references `users` table
+
+* `follower_id` references `users` table
 
 https://dbdiagram.io/d/61afea158c901501c0e59846
