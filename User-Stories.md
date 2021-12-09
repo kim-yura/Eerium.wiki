@@ -20,7 +20,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 * **Then** at the top of the form, I will see a red message `Invalid Login: Please try again.`
 
 3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-* **Then** at he top of the form, I will see a red message `Invalid Login: Please try again.`
+* **Then** at the top of the form, I will see a red message `Invalid Login: Please try again.`
 
 4. **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
 * **Then** I will be redirected to the homepage at the `/` route.
@@ -71,3 +71,38 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 7. **When** I have an empty field and press Enter or press the "Sign Up" button
 * **Then** at the top of the form, I will see a red message `Please provide valid email address, username, and password`.
+
+***
+
+## User Story 3: Home Page for Users Not Signed In
+
+As a **signed out user**, I want to **be able to access the home page of Eerium**, so that I can **see a generic feed of popular/recent stories**.
+
+* User accesses the feed via the `/` route.
+* User will see 10 most popular/recent stories.
+* User will be able to access footer links to search stories by categories.
+
+### Acceptance criteria
+
+1. **Given** that I'm a signed out user and
+* **When** I'm on the `/` route
+* **Then** I will see a generic feed of popular/recent stories, a navbar with options to write and sign in/sign up, and a footer with options to filter stories by categories.
+
+2. **When** I click any of the footer links,
+* **Then** I will be redirected to a page displaying stories filtered by that category.
+
+3. **When** I click on the Write button on the navbar,
+* **Then** I will be redirected to a Sign In/Sign Up page.
+
+4. **When** I click on the Sign In button on the navbar,
+* ** Then** I will be redirected to the `/login` route.
+
+5. **When** I click on the Sign Up button on the navbar,
+* **Then** I will be redirected to the `/signup` route.
+
+6. **When** I click on any story,
+* **Then** I will be redirected to a page containing the contents and details of that story.
+
+***
+
+## User Story 4: Home Page for Users Signed In
