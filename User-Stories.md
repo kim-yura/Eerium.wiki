@@ -32,3 +32,11 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 6. **Given** that I am a logged-out user
 * **When** I try to navigate to the homepage at the `/` route
 * **Then** I will be redirected to the `/login` route
+
+
+***
+
+### User Story 2: Sign Up
+
+As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access this awesome website**.
+
