@@ -5,7 +5,6 @@
 | column name   | data type | details                   |
 | ---           | ---       | ---                       |
 | id            | int       | not null, pk, increment   |
-| full_name     | varchar   | not null                  |
 | username      | varchar   | not null, unique          |
 | password      | varchar   | not null                  |
 | email         | varchar   | not null, unique          |
