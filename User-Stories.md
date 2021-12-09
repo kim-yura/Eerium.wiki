@@ -13,7 +13,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 ### Acceptance criteria
 
 1. **Given** that I'm a logged-out user and
-* **When** I'm on the `/login` roue
+* **When** I'm on the `/login` route
 * **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 
 2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
@@ -40,3 +40,34 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 
 As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access this awesome website**.
 
+* User will register via `/signup` route.
+* User will be redirected to the `/` homepage with a personalized feed.
+* Users will signup using an email, username, and password.
+* If the password does not match password requirements, display the message `Invalid password`.
+* If the password does not match the confirm password, display the message `Passwords do not match`.
+* If the email provided exists in the database, display the message `Existing account found with provided email address`.
+* If the username provided exists in the database, display the message `Username is unavailable`.
+
+### Acceptance criteria
+
+1. **Given* that I'm a logged-out user without an existing account and
+* **When** I'm on the `/signup` route
+* **Then** there will be a signup form with an email, password, and confirm password field and a "Sign Up" button to submit the form.
+
+2. **When** I try to fill out the form with a password that does not match password requirements and press Enter or press the "Sign Up" button
+* **Then** at the top of the form, I will see a red message `Invalid password`.
+
+3. **When** I try to fill out the form with a password and a confirm password that do not match, and press Enter or press the "Sign Up" button
+* **Then** at the top of the form, I will see a red message `Passwords do not match`.
+
+4. **When** I try to fill out the form with an email address that already exists in the database and press Enter or press the "Sign Up" button
+* **Then** at the top of the form, I will see a red message `Existing account found with provided email address`.
+
+5. **When** I try to fill out the form with an invalid email address and press Enter or press the "Sign Up" button
+* **Then** at the top of the form, I will see a red message `Invalid email address`.
+
+6. **When** I try to fill out the form with a username that already exists in the database and press Enter or press the "Sign Up" button
+* **Then** at the top of the form, I will see a red message `Username is unavailable`.
+
+7. **When** I have an empty field and press Enter or press the "Sign Up" button
+* **Then** at the top of the form, I will see a red message `Please provide valid email address, username, and password`.
