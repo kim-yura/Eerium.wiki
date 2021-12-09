@@ -36,7 +36,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 
 ***
 
-### User Story 2: Sign Up
+## User Story 2: Sign Up
 
 As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access this awesome website**.
 
