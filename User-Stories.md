@@ -138,7 +138,7 @@ As a **signed in user**, I want to **be able to access the home page of Eerium**
 
 ## User Story 5: Stories for Signed In Users
 
-As an *authorized user*, I want to *be able to create new stories, edit my published stories, and delete my stories*.
+As an **authorized user**, I want to **be able to create new stories, edit my published stories, and delete my stories**.
 
 * User will create new stories via `/stories/create` route.
 * User will be able to view published stories via `/users/:userId` route.
