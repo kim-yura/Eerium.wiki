@@ -306,3 +306,34 @@ As an **unauthorized user**, I should **be unable to like an existing story or e
 ***
 
 ## User Story 12: Follows for Signed In Users
+
+As an **authorized user**, I should **be able to follow other users or unfollow followed users**, so that I can **see their stories in my feed**.
+
+### Acceptance criteria
+
+1. **Given** that I'm a signed in user...
+
+* **When** I'm on a `/stories/:storyId` route,
+  * **Then** there will be a button to `follow` the creator of the story,
+  * **Then** there will be links to navigate to the `/users/:userId` of the creator of the story, and those of any comments belonging to that story.
+
+* **When** I click on the `follow` button for the creator of the story,
+  * **Then** there will be visual confirmation of the follow being processed without causing a refresh/redirect.
+
+* **When** I click on the `follow` button for a creator that I already follow,
+  * **Then** there will be visual confirmation of the unfollow being processed without causing a refresh/redirect.
+
+* **When** I'm on a `/users/:userId` route,
+  * **Then** there will be a button to `follow` that user.
+
+* **When** I click on the `follow` button for a user whose page I am on,
+  * **Then** there will be visual confirmation of the follow being processed without causing a refresh/redirect.
+
+* **When** I click on the `follow` button for a user that I already follow whose page I am on,
+  * **Then** there will be visual confirmation of the unfollow being processed without causing a refresh/redirect.
+
+* **When** I am on my own `/users/:userId` page,
+  * **Then** there will be a list of other users that I currently follow.
+
+* **When** I click on the `follow` button for any of the users that I currently follow while on my own `/users/:userId` page,
+  * **Then** there will be visual confirmation of the unfollow being processed without causing a refresh/redirect.
