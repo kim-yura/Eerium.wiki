@@ -106,3 +106,30 @@ As a **signed out user**, I want to **be able to access the home page of Eerium*
 ***
 
 ## User Story 4: Home Page for Users Signed In
+
+As a **signed in user**, I want to **be able to access the home page of Eerium**, so tha I can **see a personalized feed of stories relevant to my interests/follows*.
+
+* User accesses the feed via the `/` route.
+* User will see 10 most popular/recent stories that are relevant to their interests or by accounts that they follow.
+* User will be able to access footer links to search stories by categories.
+
+### Acceptance criteria
+
+1. **Given** that I'm a signed in user and
+* **When** I'm on the `/` route
+* **Then** I will see a feed containing popular and recent stories that are relevant to my interests (i.e., categories that I follow) or by accounts that I follow, a navbar with options to write, sign out, or go into account settings, and a footer with options to filter stories by categories.
+
+2. **When** I click any of the footer links,
+* **Then** I will be redirected to a page displaying stories filtered by that category.
+
+3. **When** I click on the Write button on the navbar,
+* **Then** I will be redirected to the `/stories/create` route.
+
+4. **When** I click on the Sign Out button on the navbar,
+* **Then** I will be signed out and redirected to the `/` route.
+
+5. **When** I click on the account settings button on the navbar,
+* **Then** I will be redirected to the `/users/:id` route.
+
+6. **When** I click on any story,
+* **Then** I will be redirected to a page containing the contents and details of that story.
