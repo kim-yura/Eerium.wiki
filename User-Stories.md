@@ -107,7 +107,7 @@ As a **signed out user**, I want to **be able to access the home page of Eerium*
 
 ## User Story 4: Home Page for Users Signed In
 
-As a **signed in user**, I want to **be able to access the home page of Eerium**, so tha I can **see a personalized feed of stories relevant to my interests/follows*.
+As a **signed in user**, I want to **be able to access the home page of Eerium**, so that I can **see a personalized feed of stories relevant to my interests/follows**.
 
 * User accesses the feed via the `/` route.
 * User will see 10 most popular/recent stories that are relevant to their interests or by accounts that they follow.
