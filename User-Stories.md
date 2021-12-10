@@ -95,7 +95,7 @@ As a **signed out user**, I want to **be able to access the home page of Eerium*
     * **Then** I will be redirected to a Sign In/Sign Up page.
 
   * **When** I click on the Sign In button on the navbar,
-    * ** Then** I will be redirected to the `/login` route.
+    * **Then** I will be redirected to the `/login` route.
 
   * **When** I click on the Sign Up button on the navbar,
     * **Then** I will be redirected to the `/signup` route.
@@ -122,14 +122,14 @@ As a **signed in user**, I want to **be able to access the home page of Eerium**
   * **When** I click any of the footer links,
     * **Then** I will be redirected to a page displaying stories filtered by that category.
 
-3. **When** I click on the Write button on the navbar,
-* **Then** I will be redirected to the `/stories/create` route.
+  * **When** I click on the Write button on the navbar,
+    * **Then** I will be redirected to the `/stories/create` route.
 
-4. **When** I click on the Sign Out button on the navbar,
-* **Then** I will be signed out and redirected to the `/` route.
+  * **When** I click on the Sign Out button on the navbar,
+    * **Then** I will be signed out and redirected to the `/` route.
 
-5. **When** I click on the account settings button on the navbar,
-* **Then** I will be redirected to the `/users/:id` route.
+  * **When** I click on the account settings button on the navbar,
+    * **Then** I will be redirected to the `/users/:id` route.
 
-6. **When** I click on any story,
-* **Then** I will be redirected to a page containing the contents and details of that story.
+  * **When** I click on any story,
+    * **Then** I will be redirected to a page containing the contents and details of that story.
