@@ -148,17 +148,41 @@ As an *authorized user*, I want to *be able to create new stories, edit my publi
 ### Acceptance criteria
 
 1. **Given** that I'm a logged-in user...
-* **When** I'm on the `/users/:userId` route
+* **When** I'm on the `/users/:userId` route,
   * **Then** there will be a list of stories that I have published, with an `edit` and `delete` button for each story, and a `create` button to create a new story.
 
-* **When** I click the `create` button to create a new story
+* **When** I click the `create` button to create a new story,
   * **Then** I will be redirected to the `/stories/create` route, where I can fill out a form to create a new story.
 
-* **When** I click the `edit` button for a story
+* **When** I click the `edit` button for a story,
   * **Then** I will be redirected to the `/stories/:storyId/edit` route.
 
-* **When** I click the `delete` button for a story
+* **When** I click the `delete` button for a story,
   * **Then** the selected story will be deleted, and the contents of the `/users/:userId` route will refresh.
+
+* **When** I'm on the `/stories/create` route,
+  * **Then** I will see a form that will intake information related to the story I am creating. This will include a `title` input, a `content` textarea, and a `submit` button that I can click to submit the story.
+
+* **When** I try to submit the `create` form with a missing title,
+  * **Then** at the top of the form, I will see a red message `Please provide a valid title`.
+
+* **When** I try to submit the `create` form with missing content,
+  * **Then** at the top of the form, I will see a red message `Please provide valid content`.
+
+* **When** I successfully submit the `create` form with the requisite data,
+  * **Then** I will be redirected to the `/stories/:storyId` route showing the successfully created story.
+
+* **When** I'm on the `/stories/:storyId/edit` route,
+  * **Then** I will see a form that is prefilled with information from the story. This will include the `title` and the `content`, as well as a `submit` button that I can click to submit the edits.
+
+* **When** I delete the `title` and try to submit the `edit` form with a missing title,
+  * **Then** at the top of the form, I will see a red message `Please provide a valid title`.
+
+* **When** I delete the `content` and try to submit the `edit` form with missing content,
+  * **Then** at the top of the form, I will see a red message `Please provide valid content`.
+
+* **When** I successfully submit the `edit` form with the requisite data,
+  * **Then** I will be redirected to the `/stories/:storyId` route showing the successfully edited story.
 
 ***
 
