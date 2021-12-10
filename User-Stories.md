@@ -133,3 +133,31 @@ As a **signed in user**, I want to **be able to access the home page of Eerium**
 
   * **When** I click on any story,
     * **Then** I will be redirected to a page containing the contents and details of that story.
+
+***
+
+## User Story 5: Stories for Signed In Users
+
+***
+
+## User Story 6: Stories for Signed Out Users
+
+***
+
+## User Story 7: Comments for Signed In Users
+
+***
+
+## User Story 8: Comments for Signed Out Users
+
+*** 
+
+## User Story 9: Likes for Signed In Users
+
+***
+
+## User Story 10: Likes for Signed Out Users
+
+***
+
+## User Story 11: Follows for Signed In Users
