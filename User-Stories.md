@@ -50,27 +50,27 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ### Acceptance criteria
 
-1. **Given* that I'm a logged-out user without an existing account and
-* **When** I'm on the `/signup` route
-* **Then** there will be a signup form with an email, password, and confirm password field and a "Sign Up" button to submit the form.
+1. **Given** that I'm a logged-out user without an existing account and
+  * **When** I'm on the `/signup` route
+    * **Then** there will be a signup form with an email, password, and confirm password field and a "Sign Up" button to submit the form.
 
-2. **When** I try to fill out the form with a password that does not match password requirements and press Enter or press the "Sign Up" button
-* **Then** at the top of the form, I will see a red message `Invalid password`.
+  * **When** I try to fill out the form with a password that does not match password requirements and press Enter or press the "Sign Up" button
+    * **Then** at the top of the form, I will see a red message `Invalid password`.
 
-3. **When** I try to fill out the form with a password and a confirm password that do not match, and press Enter or press the "Sign Up" button
-* **Then** at the top of the form, I will see a red message `Passwords do not match`.
+  * **When** I try to fill out the form with a password and a confirm password that do not match, and press Enter or press the "Sign Up" button
+    * **Then** at the top of the form, I will see a red message `Passwords do not match`.
 
-4. **When** I try to fill out the form with an email address that already exists in the database and press Enter or press the "Sign Up" button
-* **Then** at the top of the form, I will see a red message `Existing account found with provided email address`.
+  * **When** I try to fill out the form with an email address that already exists in the database and press Enter or press the "Sign Up" button
+    * **Then** at the top of the form, I will see a red message `Existing account found with provided email address`.
 
-5. **When** I try to fill out the form with an invalid email address and press Enter or press the "Sign Up" button
-* **Then** at the top of the form, I will see a red message `Invalid email address`.
+  * **When** I try to fill out the form with an invalid email address and press Enter or press the "Sign Up" button
+    * **Then** at the top of the form, I will see a red message `Invalid email address`.
 
-6. **When** I try to fill out the form with a username that already exists in the database and press Enter or press the "Sign Up" button
-* **Then** at the top of the form, I will see a red message `Username is unavailable`.
+  * **When** I try to fill out the form with a username that already exists in the database and press Enter or press the "Sign Up" button
+    * **Then** at the top of the form, I will see a red message `Username is unavailable`.
 
-7. **When** I have an empty field and press Enter or press the "Sign Up" button
-* **Then** at the top of the form, I will see a red message `Please provide valid email address, username, and password`.
+  * **When** I have an empty field and press Enter or press the "Sign Up" button
+    * **Then** at the top of the form, I will see a red message `Please provide valid email address, username, and password`.
 
 ***
 
@@ -85,23 +85,23 @@ As a **signed out user**, I want to **be able to access the home page of Eerium*
 ### Acceptance criteria
 
 1. **Given** that I'm a signed out user and
-* **When** I'm on the `/` route
-* **Then** I will see a generic feed of popular/recent stories, a navbar with options to write and sign in/sign up, and a footer with options to filter stories by categories.
+  * **When** I'm on the `/` route
+    * **Then** I will see a generic feed of popular/recent stories, a navbar with options to write and sign in/sign up, and a footer with options to filter stories by categories.
 
-2. **When** I click any of the footer links,
-* **Then** I will be redirected to a page displaying stories filtered by that category.
+  * **When** I click any of the footer links,
+    * **Then** I will be redirected to a page displaying stories filtered by that category.
 
-3. **When** I click on the Write button on the navbar,
-* **Then** I will be redirected to a Sign In/Sign Up page.
+  * **When** I click on the Write button on the navbar,
+    * **Then** I will be redirected to a Sign In/Sign Up page.
 
-4. **When** I click on the Sign In button on the navbar,
-* ** Then** I will be redirected to the `/login` route.
+  * **When** I click on the Sign In button on the navbar,
+    * ** Then** I will be redirected to the `/login` route.
 
-5. **When** I click on the Sign Up button on the navbar,
-* **Then** I will be redirected to the `/signup` route.
+  * **When** I click on the Sign Up button on the navbar,
+    * **Then** I will be redirected to the `/signup` route.
 
-6. **When** I click on any story,
-* **Then** I will be redirected to a page containing the contents and details of that story.
+  * **When** I click on any story,
+    * **Then** I will be redirected to a page containing the contents and details of that story.
 
 ***
 
@@ -116,11 +116,11 @@ As a **signed in user**, I want to **be able to access the home page of Eerium**
 ### Acceptance criteria
 
 1. **Given** that I'm a signed in user and
-* **When** I'm on the `/` route
-* **Then** I will see a feed containing popular and recent stories that are relevant to my interests (i.e., categories that I follow) or by accounts that I follow, a navbar with options to write, sign out, or go into account settings, and a footer with options to filter stories by categories.
+  * **When** I'm on the `/` route
+    * **Then** I will see a feed containing popular and recent stories that are relevant to my interests (i.e., categories that I follow) or by accounts that I follow, a navbar with options to write, sign out, or go into account settings, and a footer with options to filter stories by categories.
 
-2. **When** I click any of the footer links,
-* **Then** I will be redirected to a page displaying stories filtered by that category.
+  * **When** I click any of the footer links,
+    * **Then** I will be redirected to a page displaying stories filtered by that category.
 
 3. **When** I click on the Write button on the navbar,
 * **Then** I will be redirected to the `/stories/create` route.
