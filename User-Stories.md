@@ -36,7 +36,26 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 
 ***
 
-## User Story 2: Sign Up
+## User Story 2: Logout
+
+As an **authorized user**, I want to **be able to logout of the website via a button**, so that I can **close my session**.
+
+* User will logout via `/logout` button.
+* User will be redirected to the `/` homepage.
+
+### Acceptance criteria
+
+1. **Given** that I'm a logged-in user...
+
+* **When** I am on the website,
+  * **Then** there will be a button to logout in the navbar.
+
+* **When** I click the `logout` button,
+  * **Then** I will be logged out, my session will be terminated, and I will be redirected to the `/` homepage.
+
+***
+
+## User Story 3: Sign Up
 
 As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access this awesome website**.
 
@@ -50,7 +69,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-out user without an existing account and
+1. **Given** that I'm a logged-out user without an existing account...
   * **When** I'm on the `/signup` route
     * **Then** there will be a signup form with an email, password, and confirm password field and a "Sign Up" button to submit the form.
 
@@ -74,7 +93,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ***
 
-## User Story 3: Home Page for Users Not Signed In
+## User Story 4: Home Page for Users Not Signed In
 
 As a **signed out user**, I want to **be able to access the home page of Eerium**, so that I can **see a generic feed of popular/recent stories**.
 
@@ -84,7 +103,7 @@ As a **signed out user**, I want to **be able to access the home page of Eerium*
 
 ### Acceptance criteria
 
-1. **Given** that I'm a signed out user and
+1. **Given** that I'm a signed out user...
   * **When** I'm on the `/` route
     * **Then** I will see a generic feed of popular/recent stories, a navbar with options to write and sign in/sign up, and a footer with options to filter stories by categories.
 
@@ -105,7 +124,7 @@ As a **signed out user**, I want to **be able to access the home page of Eerium*
 
 ***
 
-## User Story 4: Home Page for Users Signed In
+## User Story 5: Home Page for Users Signed In
 
 As a **signed in user**, I want to **be able to access the home page of Eerium**, so that I can **see a personalized feed of stories relevant to my interests/follows**.
 
@@ -115,7 +134,7 @@ As a **signed in user**, I want to **be able to access the home page of Eerium**
 
 ### Acceptance criteria
 
-1. **Given** that I'm a signed in user and
+1. **Given** that I'm a signed in user...
   * **When** I'm on the `/` route
     * **Then** I will see a feed containing popular and recent stories that are relevant to my interests (i.e., categories that I follow) or by accounts that I follow, a navbar with options to write, sign out, or go into account settings, and a footer with options to filter stories by categories.
 
@@ -136,7 +155,7 @@ As a **signed in user**, I want to **be able to access the home page of Eerium**
 
 ***
 
-## User Story 5: Stories for Signed In Users
+## User Story 6: Stories for Signed In Users
 
 As an **authorized user**, I want to **be able to create new stories, edit my published stories, and delete my stories**.
 
@@ -147,7 +166,7 @@ As an **authorized user**, I want to **be able to create new stories, edit my pu
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-in user and
+1. **Given** that I'm a logged-in user...
 * **When** I'm on the `/users/:userId` route,
   * **Then** there will be a list of stories that I have published, with an `edit` and `delete` button for each story, and a `create` button to create a new story.
 
@@ -192,7 +211,7 @@ As an **authorized user**, I want to **be able to create new stories, edit my pu
 
 ***
 
-## User Story 6: Stories for Signed Out Users
+## User Story 7: Stories for Signed Out Users
 
 As an **unauthorized user**, I should **be unable to create new stories, edit any published stories, or delete any published stories**. Instead, I should **be redirected to the `login` route**.
 
@@ -200,20 +219,20 @@ As an **unauthorized user**, I should **be unable to create new stories, edit an
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-out user and
+1. **Given** that I'm a logged-out user...
 
 * **When** I'm on the `/users/:userId`, `/stories/create`, `/stories/:storyId/edit` or `/stories/:storyId/delete` routes,
   * **Then** I will be redirected to the `/login` route.
 
 ***
 
-## User Story 7: Comments for Signed In Users
+## User Story 8: Comments for Signed In Users
 
 As an **authorized user**, I should **be able to leave a comment on any published story, or edit/delete any comments that I have made on any published story**, so that I can **interact with other users' content**.
 
 ### Acceptance criteria
 
-1. **Given** that I'm a signed in user and
+1. **Given** that I'm a signed in user...
 * **When** I'm on a `/stories/:storyId` route,
   * **Then** there will be a list of comments made under that specific story.
   * **Then** there will be an option to add more comments without causing a refresh/redirect.
@@ -224,7 +243,7 @@ As an **authorized user**, I should **be able to leave a comment on any publishe
 
 ***
 
-## User Story 8: Comments for Signed Out Users
+## User Story 9: Comments for Signed Out Users
 
 As an **unauthorized user**, I should **be unable to create new comments, edit any existing comments, or delete any existing comments**. Instead, I should **be redirected to the `login` route**.
 
@@ -232,7 +251,7 @@ As an **unauthorized user**, I should **be unable to create new comments, edit a
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-out user and
+1. **Given** that I'm a logged-out user...
 
 * **When** I'm on the `/stories/:storyId` route,
   * **Then** there will be a list of visible comments made under that specific story.
@@ -242,12 +261,12 @@ As an **unauthorized user**, I should **be unable to create new comments, edit a
 
 *** 
 
-## User Story 9: Likes for Signed In Users
+## User Story 10: Likes for Signed In Users
 
 ***
 
-## User Story 10: Likes for Signed Out Users
+## User Story 11: Likes for Signed Out Users
 
 ***
 
-## User Story 11: Follows for Signed In Users
+## User Story 12: Follows for Signed In Users
