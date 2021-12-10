@@ -12,9 +12,9 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-out user and
+1. **Given** that I'm a logged-out user...
 * **When** I'm on the `/login` route
-* **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
+    * **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 
 2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
 * **Then** at the top of the form, I will see a red message `Invalid Login: Please try again.`
