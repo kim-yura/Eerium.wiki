@@ -147,7 +147,7 @@ As an **authorized user**, I want to **be able to create new stories, edit my pu
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-in user...
+1. **Given** that I'm a logged-in user and
 * **When** I'm on the `/users/:userId` route,
   * **Then** there will be a list of stories that I have published, with an `edit` and `delete` button for each story, and a `create` button to create a new story.
 
@@ -200,7 +200,7 @@ As an **unauthorized user**, I should **be unable to create new stories, edit an
 
 ### Acceptance criteria
 
-1. **Given** that I'm a logged-out user...
+1. **Given** that I'm a logged-out user and
 
 * **When** I'm on the `/users/:userId`, `/stories/create`, `/stories/:storyId/edit` or `/stories/:storyId/delete` routes,
   * **Then** I will be redirected to the `/login` route.
@@ -208,6 +208,19 @@ As an **unauthorized user**, I should **be unable to create new stories, edit an
 ***
 
 ## User Story 7: Comments for Signed In Users
+
+As an **authorized user**, I should **be able to leave a comment on any published story, or edit/delete any comments that I have made on any published story**, so that I can **interact with other users' content**.
+
+### Acceptance criteria
+
+1. **Given** that I'm a signed in user and
+* **When** I'm on a `/stories/:storyId` route,
+  * **Then** there will be a list of comments made under that specific story.
+  * **Then** there will be an option to add more comments without causing a refresh/redirect.
+
+* **When** I'm on a `/stories/:storyId` route and there are comments that I have previously made,
+  * **Then** there will be an option to edit any of my existing comments without causing a refresh/redirect.
+  * **Then** there will be an option to delete any of my existing comments without causing a refresh/redirect.
 
 ***
 
