@@ -24,4 +24,4 @@ This web app uses the following API routes to dynamically update the page to cre
 
     * POST /api/users/:id/follows
     
-    * DELETE /api/users/:id/follows
+    * DELETE /api/users/:id/follows/:id
