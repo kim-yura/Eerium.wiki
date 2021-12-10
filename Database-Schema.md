@@ -1,5 +1,7 @@
 # Database Schema
 
+![Database Schema Visual](https://imgur.com/hbA2rVE)
+
 ### `users`
 
 | column name   | data type | details                   |
