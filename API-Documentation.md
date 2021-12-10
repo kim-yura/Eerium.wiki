@@ -13,7 +13,7 @@ This web app uses the following API routes to dynamically update the page to cre
     * PATCH/api/comments/:id
 
 ## Likes
-* A logged in user can Like or REALLY LIKE a Story or Comment with visible confirmation without causing a refresh/redirect.
+* A logged in user can Like a Story or Comment with visible confirmation without causing a refresh/redirect. (Might add SUPER LIKE functionality later.)
 
     * POST /api/stories/:id/likes
 
