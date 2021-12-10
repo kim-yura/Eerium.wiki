@@ -226,6 +226,20 @@ As an **authorized user**, I should **be able to leave a comment on any publishe
 
 ## User Story 8: Comments for Signed Out Users
 
+As an **unauthorized user**, I should **be unable to create new comments, edit any existing comments, or delete any existing comments**. Instead, I should **be redirected to the `login` route**.
+
+* Unauthorized users will not have permissions to create, edit, or delete comments.
+
+### Acceptance criteria
+
+1. **Given** that I'm a logged-out user and
+
+* **When** I'm on the `/stories/:storyId` route,
+  * **Then** there will be a list of visible comments made under that specific story.
+
+* **When** I try to create a new comment,
+  * **Then** I will be redirected to the `/login` route.
+
 *** 
 
 ## User Story 9: Likes for Signed In Users
