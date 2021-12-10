@@ -263,6 +263,27 @@ As an **unauthorized user**, I should **be unable to create new comments, edit a
 
 ## User Story 10: Likes for Signed In Users
 
+As an **authorized user**, I should **be able to like an existing story or existing comment**, so that I can **interact with other users' content**.
+
+### Acceptance criteria
+
+1. **Given** that I'm a signed in user...
+* **When** I'm on a `/stories/:storyId` route,
+  * **Then** there will be a button to `like` that story as well as a like count.
+  * **Then** there will be a list of comments made under that specific story, each with a button to `like` that comment and a like count.
+
+* **When** I click on the `like` button for the story
+  * **Then** there will be visual confirmation of the like being processed without causing a refresh/redirect.
+
+* **When** I click on the `like` button for a comment
+  * **Then** there will be visual confirmation of the like being processed without causing a refresh/redirect.
+
+* **When** I click on the `like` button for a story that I have already liked
+  * **Then** there will be visual confirmation of the like being withdrawn without causing a refresh/redirect.
+
+* **When** I click on the `like` button for a comment that I have already liked
+  * **Then** there will be visual confirmation of the like being withdrawn without causing a refresh/redirect.
+
 ***
 
 ## User Story 11: Likes for Signed Out Users
