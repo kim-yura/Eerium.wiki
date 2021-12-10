@@ -160,6 +160,9 @@ As an **authorized user**, I want to **be able to create new stories, edit my pu
 * **When** I click the `delete` button for a story,
   * **Then** the selected story will be deleted, and the contents of the `/users/:userId` route will refresh.
 
+* **When** I'm on the `/stories/:storyId/delete` route **and** I am not the owner of this story,
+  * **Then** at the top of the page, I will see a red message `You do not have permission to delete this story`.
+
 * **When** I'm on the `/stories/create` route,
   * **Then** I will see a form that will intake information related to the story I am creating. This will include a `title` input, a `content` textarea, and a `submit` button that I can click to submit the story.
 
@@ -172,8 +175,11 @@ As an **authorized user**, I want to **be able to create new stories, edit my pu
 * **When** I successfully submit the `create` form with the requisite data,
   * **Then** I will be redirected to the `/stories/:storyId` route showing the successfully created story.
 
-* **When** I'm on the `/stories/:storyId/edit` route,
+* **When** I'm on the `/stories/:storyId/edit` route **and** I am the owner of this story,
   * **Then** I will see a form that is prefilled with information from the story. This will include the `title` and the `content`, as well as a `submit` button that I can click to submit the edits.
+
+* **When** I'm on the `/stories/:storyId/edit` route **and** I am not the owner of this story,
+  * **Then** at the top of the page, I will see a red message `You do not have permission to edit this story`.
 
 * **When** I delete the `title` and try to submit the `edit` form with a missing title,
   * **Then** at the top of the form, I will see a red message `Please provide a valid title`.
@@ -187,6 +193,17 @@ As an **authorized user**, I want to **be able to create new stories, edit my pu
 ***
 
 ## User Story 6: Stories for Signed Out Users
+
+As an **unauthorized user**, I should **be unable to create new stories, edit any published stories, or delete any published stories**. Instead, I should **be redirected to the `login` route**.
+
+* Unauthorized users will not have permissions to create, edit, or delete stories.
+
+### Acceptance criteria
+
+1. **Given** that I'm a logged-out user...
+
+* **When** I'm on the `/users/:userId`, `/stories/create`, `/stories/:storyId/edit` or `/stories/:storyId/delete` routes,
+  * **Then** I will be redirected to the `/login` route.
 
 ***
 
