@@ -150,12 +150,15 @@ As an *authorized user*, I want to *be able to create new stories, edit my publi
 1. **Given** that I'm a logged-in user...
 * **When** I'm on the `/users/:userId` route
   * **Then** there will be a list of stories that I have published, with an `edit` and `delete` button for each story, and a `create` button to create a new story.
-  * **When** I click the `create` button to create a new story
-    * **Then** I will be redirected to the `/stories/create` route, where I can fill out a form to create a new story.
-  * **When** I click the `edit` button for a story
-    * **Then** I will be redirected to the `/stories/:storyId/edit` route.
-  * **When** I click the `delete` button for a story
-    * **Then** the selected story will be deleted, and the contents of the `/users/:userId` route will refresh.
+
+* **When** I click the `create` button to create a new story
+  * **Then** I will be redirected to the `/stories/create` route, where I can fill out a form to create a new story.
+
+* **When** I click the `edit` button for a story
+  * **Then** I will be redirected to the `/stories/:storyId/edit` route.
+
+* **When** I click the `delete` button for a story
+  * **Then** the selected story will be deleted, and the contents of the `/users/:userId` route will refresh.
 
 ***
 
