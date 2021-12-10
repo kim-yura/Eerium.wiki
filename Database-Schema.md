@@ -1,6 +1,6 @@
 # Database Schema
 
-![Database Schema Visual](https://i.imgur.com/hbA2rVE.jpg)
+![Database Schema Visual](https://i.imgur.com/BW62VEz.jpg)
 
 ### `users`
 
