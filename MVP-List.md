@@ -7,7 +7,7 @@ Eerium, a Medium clone, is a website for users to easily and freely post their t
 
 • Users can't use certain features without logging in (like posting a story, leaving a comment, and liking stories/comments).
 
-• Logged in users are directed to their profile page which displays their stories (maybe comments too).
+• Logged in users are directed to the homepage with an indication that they have successfully logged in (perhaps on the navbar).
 
 • Logged out users are directed to a page displaying several recent stories and their comments.
 
