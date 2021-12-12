@@ -52,5 +52,9 @@ This page displays the profile for a specific user. On this page, logged in user
 
 This page displays the followers of a specific user. On this page, both logged in users and logged out users will see the followers of this user. Users on this page will see a "Follow "button to follow this user, a message button to send message to this user. This user's profile is also accessible on this page. The list of followers allow users to follow by clicking the "Follow" button. Each follower's introduction, name, and profile image can be seen on this page.
 
+    * GET /username/followers
+
 ## **/username/following**
 This page displays the followings of a specific user. On this page, both logged in users and logged out users will see users and publications that this user follows. Users on this page will see a "Follow "button to follow this user, a message button to send message to this user. This user's profile is also accessible on this page. The list of followers, "People" and "Publications" allow users to follow by clicking a "Follow" button. Each following's introduction, name, and profile image can be seen on this page.
+
+    * GET /username/following
