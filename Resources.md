@@ -30,3 +30,4 @@
 - npm install bcryptjs
 - npm install express-session
 - npm install connect-pg-simple
+- npm install cors
