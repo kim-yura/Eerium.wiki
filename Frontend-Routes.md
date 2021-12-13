@@ -32,29 +32,29 @@ The page is much the same except that there is no "Following" tab or saving, or 
 
   * GET /
 
-## **/new-story**
+## **/stories**
 
 This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with the website icon, a statement saying "Draft in (Username)" as well as a "Publish" button, an ellipses menu with options to edit the draft or share it, a notifications button and a User menu button. Below the navigation bar will be two text fields to input a "Title" and "Story" with "Tell your story..." written as a placeholder in the Story text field. To the left of either text field, when selected, there will be a plus sign icon that opens a menu for options such as inserting images, videos, and other functionalities.
 
-  * POST /new-story
+  * POST /stories
 
-## **/username/title/:id**
+## **/stories/:id**
 
 This page displays another user's story that they have written. On this page the logged in user (or logged out user) can read the story and a link to the author's profile page as well as other links that they might have provided. These links will be found under the Title and above the Story itself. Beneath the story the user can find options to subscribe (follow) the author, as well as buttons to Like the story, Comment on the story and will see a repeat of all the links posted above. Below these links are more links to recommended content followed by the footer that contains text sections titled: "Learn more," "Make Eerium yours," and "Write a story on Eerium."
 
-  * GET /username/title/:id
+  * GET /stories/:id
 
-## **/username.(/?)eerium**
+## **/users/:id**
 
 This page displays the profile for a specific user. On this page, logged in users will see a navigation bar that holds buttons for a drop down menu, search bar, "Upgrade" button and "Home" button in the shape of the website icon. The header for the page is a user-selected image that bears their Username. Below the header is another navigation bar that holds buttons for "Follow," "Direct Subscription," "Lists" and "About" as well as a button that displays how many followers they have that directs the user to a page that contains a list of all the author's followers. 
 
-## **/username/followers**
+## **/users/:id/followers**
 
 This page displays the followers of a specific user. On this page, both logged in users and logged out users will see the followers of this user. Users on this page will see a "Follow "button to follow this user, a message button to send message to this user. This user's profile is also accessible on this page. The list of followers allow users to follow by clicking the "Follow" button. Each follower's introduction, name, and profile image can be seen on this page.
 
-  * GET /username/followers
+  * GET /users/:id/followers
 
-## **/username/following**
+## **/users/:id/following**
 This page displays a specific user's followers. On this page, both logged in users and logged out users will be able to see users and publications that this user follows. Logged in users on this page will see a "Follow "button to subscribe to the creator, and a message button to send a message to the creator. The creator's profile is also accessible on this page. The list of followers, "People" and "Publications" provides a button that allows users to follow by clicking a "Follow" button. Each creator's introduction, name, and profile image can be seen on this page.
 
-  * GET /username/following
+  * GET /users/:id/following
