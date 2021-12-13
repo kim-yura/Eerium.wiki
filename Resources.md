@@ -29,3 +29,4 @@
 - npm install express-validator@^6.0.0
 - npm install bcryptjs
 - npm install express-session
+- npm install connect-pg-simple
