@@ -48,6 +48,8 @@ This page displays another user's story that they have written. On this page the
 
 This page displays the profile for a specific user. On this page, logged in users will see a navigation bar that holds buttons for a drop down menu, search bar, "Upgrade" button and "Home" button in the shape of the website icon. The header for the page is a user-selected image that bears their Username. Below the header is another navigation bar that holds buttons for "Follow," "Direct Subscription," "Lists" and "About" as well as a button that displays how many followers they have that directs the user to a page that contains a list of all the author's followers. 
 
+  * GET /users/:id
+
 ## **/users/:id/followers**
 
 This page displays the followers of a specific user. On this page, both logged in users and logged out users will see the followers of this user. Users on this page will see a "Follow "button to follow this user, a message button to send message to this user. This user's profile is also accessible on this page. The list of followers allow users to follow by clicking the "Follow" button. Each follower's introduction, name, and profile image can be seen on this page.
