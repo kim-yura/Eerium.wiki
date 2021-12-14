@@ -21,7 +21,6 @@
 | title         | varchar   | not null                  |
 | category      | varchar   |                           |
 | content       | varchar   | not null                  |
-| likeCount    | varchar   | not null                  |
 | createdAt    | timestamp | not null                  |
 
 * `userId` references `users` table
@@ -34,7 +33,6 @@
 | storyId      | int       | not null, foreign key     |
 | userId       | int       | not null, foreign key     |
 | content       | varchar   | not null                  |
-| likeCount    | int       |                           |
 | createdAt    | timestamp | not null                  |
 
 * `storyId` references `stories` table
